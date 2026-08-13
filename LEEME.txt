@@ -1,0 +1,103 @@
+=====================================================
+  NUESTRO CIELO — Cómo terminar tu página
+=====================================================
+
+¡Ya casi está lista! Solo falta que coloques tus fotos
+y videos en las carpetas correctas. Sigue estos pasos:
+
+
+1) TUS 65 FOTOS
+-----------------------------------------------------
+Ve a la carpeta:      assets/fotos/
+
+Renombra tus fotos como:
+   foto-01.jpg
+   foto-02.jpg
+   foto-03.jpg
+   ...
+   foto-65.jpg
+
+Importante:
+- Deben ir del 01 al 65 (con el cero adelante en los
+  números del 1 al 9: foto-01, foto-02... foto-09, foto-10)
+- Pueden ser .jpg o .png (si usas .png, avísame y te
+  ajusto el código en 2 segundos, o simplemente cambia
+  la extensión en el nombre del archivo)
+- Sugerencia: ponlas en orden más o menos cronológico,
+  porque la página de "Nuestra historia" usa las fotos
+  01, 08, 20, 35 y 50 como fotos clave de cada momento.
+
+¿Qué foto va en cada galería? (esto ya está armado,
+solo numera tus fotos y listo):
+   Galería 1 "El mural"          -> foto-01 a foto-13
+   Galería 2 "El tendedero"      -> foto-14 a foto-26
+   Galería 3 "El carrete"        -> foto-27 a foto-39
+   Galería 4 "Nubes de nosotros" -> foto-40 a foto-52
+   Galería 5 "El mosaico"        -> foto-53 a foto-65
+
+
+2) TUS 5 VIDEOS
+-----------------------------------------------------
+Ve a la carpeta:      assets/videos/
+
+Renombra tus videos como:
+   video-1.mp4
+   video-2.mp4
+   video-3.mp4
+   video-4.mp4
+   video-5.mp4
+
+Importante:
+- Deben ser formato .mp4 para que se reproduzcan bien
+  en todos los navegadores y celulares
+- Si tus videos son muy pesados (más de 50-80 MB cada
+  uno), la página puede tardar en cargar en el celular.
+  Te recomiendo comprimirlos un poco antes (cualquier
+  compresor de video gratis en línea funciona: "comprimir
+  video online" en Google, o la app "HandBrake").
+
+
+3) LA MÚSICA
+-----------------------------------------------------
+Ve a la carpeta:      assets/musica/
+
+Coloca tu archivo de audio y ponle exactamente este
+nombre:
+   nuestra-cancion.mp3
+
+Importante:
+- Debe ser formato .mp3
+- Así la música suena directo desde tu propio archivo,
+  sin depender de internet ni de YouTube (cero errores
+  de consola)
+- Se reproduce automáticamente apenas ella toca el botón
+  "Abrir mi regalo" en la portada, y sigue sonando sin
+  cortes mientras navega por todas las páginas
+
+
+4) CÓMO ENVIÁRSELA A ELLA
+-----------------------------------------------------
+Opción fácil (recomendada):
+  Comprime toda la carpeta "proyecto-amor" en un .zip
+  y súbela a Google Drive. Comparte el link con permiso
+  de "cualquiera con el enlace puede ver", ella descarga
+  el .zip, lo descomprime y abre el archivo "index.html"
+  (funciona en su celular igual, con un explorador de
+  archivos como "Files" o "Mis Archivos").
+
+Opción más "pro" (si quieres un link directo, tipo
+  paginaweb.com, sin que tenga que descargar nada):
+  Puedo ayudarte a subirlo gratis a un servicio como
+  Netlify o GitHub Pages, solo dime y te guío paso a paso.
+
+
+5) ANTES DE ENVIAR
+-----------------------------------------------------
+Abre el archivo "index.html" (doble clic) en tu propia
+computadora primero, para asegurarte de que las fotos
+y videos carguen bien. Navega por todas las páginas del
+menú para revisar que todo se vea como quieres.
+
+Cualquier ajuste que quieras (cambiar textos, colores,
+agregar más fotos, cambiar el orden) solo dímelo y lo
+hacemos juntos. ¡Espero que le encante! 🩵

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti, mi tesoro — Nuestro cielo</title>
+<meta name="description" content="Un rinconcito del cielo hecho para ti.">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+
+<div class="fondo-cielo"></div>
+
+<!-- Puerta de entrada: se abre al hacer click, sirve tambien para activar el audio -->
+<div class="puerta">
+  <svg class="puerta__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+    <path d="M12 21s-7.5-4.6-10-9.3C.5 8 2.4 4 6.4 4c2.1 0 3.7 1.2 5.6 3.4C13.9 5.2 15.5 4 17.6 4c4 0 5.9 4 4.4 7.7C19.5 16.4 12 21 12 21z"/>
+  </svg>
+  <h1>Tengo un pedacito de cielo<br>guardado para ti</h1>
+  <p style="opacity:.7; font-family: var(--f-cuerpo); max-width: 440px;">Antes de entrar, ponte cómoda... esto está hecho con todo mi cariño.</p>
+  <button class="boton-abrir">Abrir mi regalo 🩵</button>
+</div>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <a href="index.html" class="nav__marca">☁ nuestro cielo</a>
+  <button class="nav__hamb" aria-label="Abrir menú"><span></span></button>
+  <ul class="nav__lista">
+    <li><a href="index.html" class="activo">Inicio</a></li>
+    <li><a href="historia.html">Nuestra historia</a></li>
+    <li class="submenu-wrap">
+      <a href="galeria.html" class="submenu-disparador">Galería ▾</a>
+      <ul class="submenu">
+        <li><a href="galeria.html">Todas las galerías</a></li>
+        <li><a href="galeria-1.html">01 · El mural</a></li>
+        <li><a href="galeria-2.html">02 · El tendedero</a></li>
+        <li><a href="galeria-3.html">03 · El carrete</a></li>
+        <li><a href="galeria-4.html">04 · Nubes de nosotros</a></li>
+        <li><a href="galeria-5.html">05 · El mosaico</a></li>
+      </ul>
+    </li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="carta.html">Carta</a></li>
+  </ul>
+</nav>
+
+
+<main id="contenido">
+<!-- ===== HERO ===== -->
+<header class="hero envoltura">
+  <span class="hero__eyebrow">para mi gordita, mi reina, mi tesoro</span>
+  <h1 class="revelar">Contigo, cada cielo<br>vale la pena</h1>
+  <p class="lead revelar">Aquí guardé nuestras fotos, nuestros videos y todo lo que siento por ti. Un ratito para recordar todo lo que hemos construido... y todo lo que nos falta por vivir juntos.</p>
+
+  <div class="contador revelar" data-contador aria-label="Tiempo que llevamos juntos">
+    <div class="contador__bloque"><div class="contador__num" data-dias>0</div><div class="contador__label">días</div></div>
+    <div class="contador__bloque"><div class="contador__num" data-horas>00</div><div class="contador__label">horas</div></div>
+    <div class="contador__bloque"><div class="contador__num" data-min>00</div><div class="contador__label">min</div></div>
+    <div class="contador__bloque"><div class="contador__num" data-seg>00</div><div class="contador__label">seg</div></div>
+  </div>
+  <p class="revelar" style="opacity:.55; font-size:.85rem;">juntos desde el 6 de diciembre de 2021 — y contando ✨</p>
+
+  <a href="historia.html" class="boton revelar">Ver nuestra historia</a>
+</header>
+
+<!-- ===== ADELANTO ===== -->
+<section class="seccion envoltura">
+  <div class="titulo-seccion revelar">
+    <span class="eyebrow">un vistazo</span>
+    <h2>Todo lo que guardé para ti</h2>
+    <p>65 fotos, 5 videos y una carta escrita desde el corazón, repartidos como estrellitas por toda esta página.</p>
+  </div>
+
+  <div class="mapa-galerias revelar">
+    <a href="historia.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-01.jpg" alt="Nuestra historia" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">01</span><h3>Nuestra historia</h3><span>de cómo empezamos, a cómo somos hoy</span></div>
+    </a>
+    <a href="galeria.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-15.jpg" alt="Galería de fotos" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">02</span><h3>Galería</h3><span>65 fotos, repartidas en 5 rinconcitos</span></div>
+    </a>
+    <a href="videos.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-30.jpg" alt="Videos" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">03</span><h3>Videos</h3><span>momentos que se mueven, como mi corazón</span></div>
+    </a>
+    <a href="carta.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-45.jpg" alt="Carta para ti" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">04</span><h3>Carta</h3><span>lo que no siempre alcanzo a decirte</span></div>
+    </a>
+  </div>
+</section>
+
+<footer class="pie">
+  <span class="accent">te amo, mi niña 🩵</span>
+  <small>Hecho con todo mi amor para ti · Nuestro cielo</small>
+</footer>
+
+</main>
+
+<button class="musica-flotante" aria-label="Reproducir música">
+  <span class="musica-flotante__icono">
+    <span class="musica-flotante__anillo"></span>
+    <span class="musica-flotante__barras"><span></span><span></span><span></span></span>
+  </span>
+  <span class="musica-flotante__texto">Nuestra canción<small>en pausa</small></span>
+</button>
+
+<script src="js/galeria.js"></script>
+<script src="js/principal.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería — Nuestro cielo</title>
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+
+<div class="fondo-cielo"></div>
+
+<nav class="nav">
+  <a href="index.html" class="nav__marca">☁ nuestro cielo</a>
+  <button class="nav__hamb" aria-label="Abrir menú"><span></span></button>
+  <ul class="nav__lista">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="historia.html">Nuestra historia</a></li>
+    <li class="submenu-wrap abierta">
+      <a href="galeria.html" class="submenu-disparador activo">Galería ▾</a>
+      <ul class="submenu">
+        <li><a href="galeria.html">Todas las galerías</a></li>
+        <li><a href="galeria-1.html">01 · El mural</a></li>
+        <li><a href="galeria-2.html">02 · El tendedero</a></li>
+        <li><a href="galeria-3.html">03 · El carrete</a></li>
+        <li><a href="galeria-4.html">04 · Nubes de nosotros</a></li>
+        <li><a href="galeria-5.html">05 · El mosaico</a></li>
+      </ul>
+    </li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="carta.html">Carta</a></li>
+  </ul>
+</nav>
+
+
+<main id="contenido">
+<header class="seccion envoltura" style="text-align:center; padding-bottom:0;">
+  <span class="hero__eyebrow revelar">65 fotos, un solo amor</span>
+  <h1 class="revelar" style="font-size: clamp(2rem,5vw,3rem);">Cada foto, un pedacito de ti</h1>
+  <p class="revelar" style="max-width:560px; margin:14px auto 0; opacity:.75;">Las repartí en 5 rinconcitos distintos para que las descubras con calma, como quien mira el cielo despacio.</p>
+</header>
+
+<section class="seccion envoltura">
+  <div class="mapa-galerias revelar">
+    <a href="galeria-1.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-01.jpg" alt="El mural" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">01</span><h3>El mural</h3><span>fotos 01 – 13</span></div>
+    </a>
+    <a href="galeria-2.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-14.jpg" alt="El tendedero" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">02</span><h3>El tendedero</h3><span>fotos 14 – 26</span></div>
+    </a>
+    <a href="galeria-3.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-27.jpg" alt="El carrete" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">03</span><h3>El carrete</h3><span>fotos 27 – 39</span></div>
+    </a>
+    <a href="galeria-4.html" class="tarjeta-galeria">
+      <img src="assets/fotos/foto-40.jpg" alt="Nubes de nosotros" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">04</span><h3>Nubes de nosotros</h3><span>fotos 40 – 52</span></div>
+    </a>
+    <a href="galeria-5.html" class="tarjeta-galeria" style="grid-column: span 1;">
+      <img src="assets/fotos/foto-53.jpg" alt="El mosaico" loading="lazy">
+      <div class="tarjeta-galeria__info"><span class="num">05</span><h3>El mosaico</h3><span>fotos 53 – 65</span></div>
+    </a>
+  </div>
+</section>
+
+<footer class="pie">
+  <span class="accent">mírate lo linda que eres</span>
+  <small>Hecho con todo mi amor para ti · Nuestro cielo</small>
+</footer>
+
+</main>
+
+<button class="musica-flotante" aria-label="Reproducir música">
+  <span class="musica-flotante__icono">
+    <span class="musica-flotante__anillo"></span>
+    <span class="musica-flotante__barras"><span></span><span></span><span></span></span>
+  </span>
+  <span class="musica-flotante__texto">Nuestra canción<small>en pausa</small></span>
+</button>
+
+<script src="js/galeria.js"></script>
+<script src="js/principal.js"></script>
+</body>
+</html>

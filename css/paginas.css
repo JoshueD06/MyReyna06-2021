@@ -1,0 +1,370 @@
+/* =========================================================
+   Estilos especificos de cada pagina
+   ========================================================= */
+
+/* ============ HISTORIA / LINEA DE TIEMPO ============ */
+.linea-tiempo{
+  position:relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-top: 10px;
+}
+.linea-tiempo::before{
+  content:'';
+  position:absolute;
+  left: 50%; top:0; bottom:0;
+  width:2px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, var(--celeste) 0%, var(--gris-tormenta) 46%, var(--gris-tormenta) 58%, var(--celeste) 100%);
+  opacity:.5;
+}
+.hito{
+  position:relative;
+  display:grid;
+  grid-template-columns: 1fr 46px 1fr;
+  align-items:center;
+  gap: 26px;
+  margin-bottom: clamp(46px, 8vw, 90px);
+}
+.hito__punto{
+  grid-column:2;
+  width: 16px; height:16px; border-radius:50%;
+  background: var(--celeste-hondo);
+  box-shadow: 0 0 0 6px var(--cielo-palido), 0 0 0 8px rgba(29,127,166,.25);
+  justify-self:center;
+  z-index:2;
+}
+.hito__tarjeta{
+  grid-column: 1;
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-sm);
+  padding: 26px 28px;
+}
+.hito:nth-child(even) .hito__tarjeta{ grid-column: 3; }
+.hito__tarjeta img{ border-radius: 12px; margin-bottom: 14px; aspect-ratio: 4/3; object-fit:cover; }
+.hito__eyebrow{ font-family: var(--f-script); color: var(--celeste-vivo); font-size:1.2rem; }
+.hito__tarjeta h3{ font-size: 1.25rem; }
+.hito__tarjeta p{ opacity:.78; line-height:1.6; margin:0; }
+
+.hito--tormenta .hito__punto{ background: var(--gris-tormenta-osc); box-shadow: 0 0 0 6px var(--cielo-palido), 0 0 0 8px rgba(91,104,115,.3); }
+.hito--tormenta .hito__tarjeta{ background: linear-gradient(180deg, #eef1f3, var(--blanco)); border: 1px dashed var(--gris-tormenta); }
+.hito--reencuentro .hito__tarjeta{ background: linear-gradient(160deg, #eaf6fc, var(--blanco)); border: 1px solid rgba(29,127,166,.25); }
+.hito--reencuentro .hito__punto{ background: var(--celeste-vivo); box-shadow: 0 0 0 6px var(--cielo-palido), 0 0 0 10px rgba(67,174,221,.35); }
+
+@media (max-width: 720px){
+  .linea-tiempo::before{ left: 20px; }
+  .hito{ grid-template-columns: 40px 1fr; gap:16px; }
+  .hito__punto{ grid-column:1; }
+  .hito__tarjeta, .hito:nth-child(even) .hito__tarjeta{ grid-column: 2; }
+}
+
+/* Escena "el cielo se despeja" */
+.escena-cielo{
+  position:relative;
+  height: 260px;
+  border-radius: var(--radio);
+  overflow:hidden;
+  margin: 10px 0 50px;
+  background: linear-gradient(180deg,#dfe4e8,#f4f6f7);
+}
+.escena-cielo__sol{
+  position:absolute; left:50%; top:50%;
+  width:120px; height:120px; border-radius:50%;
+  transform: translate(-50%,-50%);
+  background: radial-gradient(circle, var(--celeste-vivo), var(--celeste));
+  filter: blur(2px);
+  opacity:.9;
+}
+.escena-cielo__nube{
+  position:absolute; width: 46%; max-width:260px;
+  color: var(--gris-tormenta-osc);
+  opacity:.9;
+  transition: transform 1.6s cubic-bezier(.2,.7,.2,1), opacity 1.6s ease;
+}
+.escena-cielo__nube svg{ width:100%; }
+.escena-cielo__nube.izq{ left:-6%; top:14%; }
+.escena-cielo__nube.der{ right:-6%; top:32%; }
+.escena-cielo.despejado .escena-cielo__nube.izq{ transform: translateX(-120%); opacity:0; }
+.escena-cielo.despejado .escena-cielo__nube.der{ transform: translateX(120%); opacity:0; }
+.escena-cielo__texto{
+  position:absolute; bottom:14px; left:0; right:0;
+  text-align:center; font-family: var(--f-script);
+  font-size: 1.3rem; color: var(--celeste-hondo);
+}
+
+/* ============ GALERIA — HUB ============ */
+.mapa-galerias{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 22px;
+}
+.tarjeta-galeria{
+  position:relative;
+  border-radius: var(--radio);
+  overflow:hidden;
+  aspect-ratio: 4/5;
+  box-shadow: var(--sombra-sm);
+  isolation:isolate;
+}
+.tarjeta-galeria img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .5s ease; }
+.tarjeta-galeria:hover img{ transform: scale(1.06); }
+.tarjeta-galeria::after{
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(16,26,36,0) 40%, rgba(16,26,36,.78) 100%);
+}
+.tarjeta-galeria__info{
+  position:absolute; left:18px; right:18px; bottom:16px; z-index:2;
+  color: var(--blanco);
+}
+.tarjeta-galeria__info .num{ font-family: var(--f-script); font-size:1.6rem; color: var(--celeste-claro); }
+.tarjeta-galeria__info h3{ color: var(--blanco); margin:0; font-size:1.15rem; }
+.tarjeta-galeria__info span{ font-size:.8rem; opacity:.75; }
+
+.paginador-galeria{
+  display:flex; justify-content:center; align-items:center;
+  gap: 10px; flex-wrap:wrap; margin-top: 50px;
+}
+.paginador-galeria a{
+  width:40px; height:40px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background: var(--blanco); box-shadow: var(--sombra-sm);
+  font-weight:600; font-size:.9rem;
+}
+.paginador-galeria a.activo{ background: var(--celeste-hondo); color: var(--blanco); }
+.paginador-galeria a.sig{ width:auto; padding:0 18px; border-radius:999px; gap:6px; }
+
+/* ============ GALERIA 1 — MASONRY / MURAL ============ */
+.mural{
+  column-count: 4;
+  column-gap: 16px;
+}
+.mural figure{
+  break-inside: avoid;
+  margin: 0 0 16px;
+  border-radius: 14px;
+  overflow:hidden;
+  box-shadow: var(--sombra-sm);
+  background: var(--blanco);
+}
+.mural img{ width:100%; display:block; }
+@media (max-width: 980px){ .mural{ column-count:3; } }
+@media (max-width: 640px){ .mural{ column-count:2; column-gap:10px;} .mural figure{ margin-bottom:10px; } }
+
+/* ============ GALERIA 2 — POLAROIDS DISPERSAS ============ */
+.tendedero{
+  position:relative;
+  padding-top: 30px;
+}
+.tendedero::before{
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background: repeating-linear-gradient(90deg, var(--celeste-hondo) 0 10px, transparent 10px 16px);
+  opacity:.35;
+}
+.polaroids{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 34px 22px;
+}
+@media (max-width: 480px){
+  .polaroids{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px 14px;
+  }
+}
+.polaroid{
+  background: var(--blanco);
+  padding: 14px 14px 34px;
+  box-shadow: var(--sombra-sm);
+  border-radius: 4px;
+  transform: rotate(var(--r, -3deg));
+  transition: transform .3s ease;
+}
+.polaroid:hover{ transform: rotate(0deg) scale(1.03); }
+.polaroid img{ aspect-ratio: 1/1; object-fit:cover; border-radius:2px; }
+.polaroid figcaption{
+  font-family: var(--f-script);
+  text-align:center; margin-top:10px;
+  color: var(--celeste-hondo); font-size:1.05rem;
+}
+.polaroid:nth-child(3n+1){ --r: -4deg; }
+.polaroid:nth-child(3n+2){ --r: 3deg; }
+.polaroid:nth-child(3n){ --r: -1.5deg; }
+
+/* ============ GALERIA 3 — TIRA DE CARRETE (scroll horizontal) ============ */
+.carrete-envoltura{ position:relative; }
+.carrete{
+  display:flex; gap: 14px;
+  overflow-x:auto;
+  padding: 18px 4px 26px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+.carrete::-webkit-scrollbar{ height:8px; }
+.carrete::-webkit-scrollbar-thumb{ background: var(--celeste); border-radius:99px; }
+.carrete figure{
+  flex: 0 0 auto;
+  width: min(78vw, 300px);
+  scroll-snap-align:center;
+  border-radius: 16px;
+  overflow:hidden;
+  box-shadow: var(--sombra-sm);
+  background:#0e1620;
+  position:relative;
+}
+.carrete img{ width:100%; aspect-ratio: 3/4; object-fit:cover; opacity:.96; }
+.carrete figure::before, .carrete figure::after{
+  content:''; position:absolute; left:0; right:0; height:14px;
+  background-image: radial-gradient(circle, rgba(255,255,255,.55) 3px, transparent 3px);
+  background-size: 20px 14px;
+  background-repeat: repeat-x;
+}
+.carrete figure::before{ top:0; }
+.carrete figure::after{ bottom:0; }
+
+/* ============ GALERIA 4 — NUBES / MARCOS OVALADOS ============ */
+.cielo-de-fotos{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px,1fr));
+  gap: 30px;
+  padding-top: 10px;
+}
+.marco-nube{
+  aspect-ratio: 1/1;
+  border-radius: 50% 50% 46% 46% / 60% 60% 40% 40%;
+  overflow:hidden;
+  box-shadow: var(--sombra-sm);
+  border: 6px solid var(--blanco);
+  transition: transform .35s ease;
+  background: linear-gradient(150deg, var(--cielo-claro), var(--celeste));
+  position: relative;
+}
+.marco-nube:nth-child(odd){ transform: translateY(-10px); }
+.marco-nube:hover{ transform: translateY(-6px) scale(1.04); }
+.marco-nube img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+@media (max-width: 640px){
+  .cielo-de-fotos{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    padding: 4px 4px 0;
+  }
+  .marco-nube{ border-width: 4px; }
+  .marco-nube:nth-child(odd){ transform: translateY(-6px); }
+}
+@media (max-width: 380px){
+  .cielo-de-fotos{ grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+
+/* Marco de respaldo si una foto todavia no fue colocada o no cargo */
+.marco-nube.sin-foto,
+figure.sin-foto,
+.polaroid.sin-foto{
+  display:flex; align-items:center; justify-content:center;
+}
+.marco-nube.sin-foto::before,
+figure.sin-foto::before,
+.polaroid.sin-foto .marcador::before{
+  content: '☁';
+  font-size: 2rem;
+  color: rgba(255,255,255,.85);
+}
+.marco-nube.sin-foto img,
+figure.sin-foto img,
+.polaroid.sin-foto img{ display:none; }
+figure.sin-foto{ background: linear-gradient(150deg, var(--cielo-claro), var(--celeste)); aspect-ratio: 4/3; }
+
+/* ============ GALERIA 5 — MOSAICO EDITORIAL ============ */
+.mosaico{
+  display:grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 110px;
+  gap: 14px;
+}
+.mosaico figure{ margin:0; border-radius:14px; overflow:hidden; box-shadow: var(--sombra-sm); }
+.mosaico img{ width:100%; height:100%; object-fit:cover; }
+.mosaico .g{ grid-column: span 3; grid-row: span 2; }
+.mosaico .m{ grid-column: span 2; grid-row: span 2; }
+.mosaico .p{ grid-column: span 2; grid-row: span 1; }
+@media (max-width: 720px){
+  .mosaico{ grid-template-columns: repeat(2,1fr); grid-auto-rows: 130px; }
+  .mosaico .g{ grid-column: span 2; grid-row: span 2; }
+  .mosaico .m{ grid-column: span 1; grid-row: span 2; }
+  .mosaico .p{ grid-column: span 1; grid-row: span 1; }
+}
+
+/* ============ VIDEOS ============ */
+.videos-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+.video-tarjeta{
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-sm);
+  overflow:hidden;
+}
+.video-tarjeta video{ width:100%; aspect-ratio:16/9; object-fit:cover; background:#0e1620; }
+.video-tarjeta__info{ padding: 16px 20px 22px; }
+.video-tarjeta__info .num{ font-family: var(--f-script); color: var(--celeste-vivo); font-size:1.15rem; }
+.video-tarjeta__info p{ margin:2px 0 0; opacity:.75; font-size:.92rem; }
+
+/* ============ CARTA ============ */
+.carta-envoltura{
+  max-width: 700px;
+  margin: 0 auto;
+  background: var(--blanco);
+  border-radius: 22px;
+  box-shadow: var(--sombra);
+  padding: clamp(30px, 6vw, 64px);
+  position:relative;
+}
+.carta-envoltura::before{
+  content:'';
+  position:absolute; inset: 14px;
+  border: 1px solid rgba(29,127,166,.18);
+  border-radius: 16px;
+  pointer-events:none;
+}
+.carta-fecha{ text-align:right; opacity:.6; font-size:.85rem; margin-bottom: 20px; }
+.carta-cuerpo p{
+  font-family: var(--f-display);
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  line-height: 1.85;
+  color: var(--tinta);
+  margin: 0 0 1.3em;
+}
+.carta-cuerpo .primera-letra::first-letter{
+  font-size: 3.4em;
+  float:left;
+  line-height:.8;
+  padding: 6px 10px 0 0;
+  color: var(--celeste-hondo);
+  font-weight:600;
+}
+.carta-firma{
+  margin-top: 30px;
+  text-align:right;
+  font-family: var(--f-script);
+  font-size: 2rem;
+  color: var(--celeste-vivo);
+}
+.carta-postdata{
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px dashed rgba(29,127,166,.25);
+  font-size: .95rem;
+  opacity:.8;
+}
+
+.corazones-caen{ position:fixed; inset:0; pointer-events:none; z-index: 5; overflow:hidden; }
+.corazon-cae{
+  position:absolute; top:-30px;
+  color: var(--celeste-vivo);
+  opacity:.75;
+  animation: caer linear forwards;
+}
+@keyframes caer{
+  to{ transform: translateY(110vh) rotate(40deg); opacity:0; }
+}

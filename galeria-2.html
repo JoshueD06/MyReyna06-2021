@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El tendedero — Galería 02 — Nuestro cielo</title>
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+
+<div class="fondo-cielo"></div>
+
+<nav class="nav">
+  <a href="index.html" class="nav__marca">☁ nuestro cielo</a>
+  <button class="nav__hamb" aria-label="Abrir menú"><span></span></button>
+  <ul class="nav__lista">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="historia.html">Nuestra historia</a></li>
+    <li class="submenu-wrap">
+      <a href="galeria.html" class="submenu-disparador">Galería ▾</a>
+      <ul class="submenu">
+        <li><a href="galeria.html">Todas las galerías</a></li>
+        <li><a href="galeria-1.html">01 · El mural</a></li>
+        <li><a href="galeria-2.html" class="activo">02 · El tendedero</a></li>
+        <li><a href="galeria-3.html">03 · El carrete</a></li>
+        <li><a href="galeria-4.html">04 · Nubes de nosotros</a></li>
+        <li><a href="galeria-5.html">05 · El mosaico</a></li>
+      </ul>
+    </li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="carta.html">Carta</a></li>
+  </ul>
+</nav>
+
+
+<main id="contenido">
+<header class="seccion envoltura" style="text-align:center; padding-bottom:20px;">
+  <span class="hero__eyebrow revelar">galería 02</span>
+  <h1 class="revelar" style="font-size: clamp(1.9rem,4.5vw,2.6rem);">El tendedero</h1>
+  <p class="revelar" style="max-width:520px; margin:10px auto 0; opacity:.75;">Fotos colgaditas al viento, como esas que nos tomamos sin pensarlo dos veces.</p>
+</header>
+
+<section class="envoltura tendedero" style="padding-bottom: 60px;">
+  <div id="galeria-polaroid" class="polaroids revelar"></div>
+
+  <div class="paginador-galeria">
+    <a href="galeria-1.html">← Anterior</a>
+    <a href="galeria-1.html">1</a>
+    <a href="galeria-2.html" class="activo">2</a>
+    <a href="galeria-3.html">3</a>
+    <a href="galeria-4.html">4</a>
+    <a href="galeria-5.html">5</a>
+    <a href="galeria-3.html" class="sig">Siguiente →</a>
+  </div>
+</section>
+
+<footer class="pie">
+  <span class="accent">mi bebé hermosa</span>
+  <small>Hecho con todo mi amor para ti · Nuestro cielo</small>
+</footer>
+
+</main>
+
+<button class="musica-flotante" aria-label="Reproducir música">
+  <span class="musica-flotante__icono">
+    <span class="musica-flotante__anillo"></span>
+    <span class="musica-flotante__barras"><span></span><span></span><span></span></span>
+  </span>
+  <span class="musica-flotante__texto">Nuestra canción<small>en pausa</small></span>
+</button>
+
+<script src="js/galeria.js"></script>
+<script src="js/principal.js"></script>
+</body>
+</html>
